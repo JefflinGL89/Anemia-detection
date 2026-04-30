@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+*.pkl
+*.h5
+*.png
+*.jpg
+*.jpeg
+*.csv
+data/
+dl_dataset/
+.env
